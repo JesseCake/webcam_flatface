@@ -1,0 +1,19 @@
+[project]
+name = "flatface"
+version = "0.1.0"
+description = "Virtual webcam that shows your face as a live, flattened video-game UV map"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.13"
+dependencies = ["mediapipe", "opencv-contrib-python", "numpy", "moderngl", "pyvirtualcam", "pillow"]
+
+[project.scripts]
+flatface = "flatface.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest"]
